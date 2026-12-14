@@ -1,4 +1,4 @@
-# RECON (Responsive Earthquake Conditions Operations Navigator) 🕷️🤖  
+# RECON (Responsive Earthquake Conditions Operations Navigator) 
 *A Six-Legged Spider Bot for Disaster Search & Rescue*
 
 ##  Project Overview
